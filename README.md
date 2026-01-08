@@ -1,7 +1,9 @@
 # Color Quantization using K means clustering
 
 https://en.wikipedia.org/wiki/Color_quantization
+
 https://en.wikipedia.org/wiki/K-means_clustering
+
 
 Color quantization simplifies an image down to having only K distinct colors. This is achieved in this implementation by using K means clustering over all the colors of the image. 
 
