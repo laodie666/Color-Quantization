@@ -23,6 +23,11 @@ K = 4:
 
 <img width="201" height="251" alt="image" src="https://github.com/user-attachments/assets/7381b61b-73dc-49b6-9e2e-5898172e8f2a" />
 
+K = 16:
+
+<img width="201" height="251" alt="image" src="https://github.com/user-attachments/assets/87431242-108a-4781-b2ba-c03f88e75c45" />
+
+
 # Example: Truman
 
 One limitation with K clustering is that clusters are often of similar sizes, thus distinct colors that takes up small portion of the skin are harder to be represented due to the centroid of the cluster being dragged away from the outliers. 
